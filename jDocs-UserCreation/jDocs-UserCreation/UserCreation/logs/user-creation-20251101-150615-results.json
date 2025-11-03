@@ -1,0 +1,147 @@
+﻿{
+    "Success":  1,
+    "Failed":  0,
+    "Details":  [
+                    {
+                        "UserName":  "dariachy",
+                        "Success":  true,
+                        "Response":  {
+                                         "Data":  {
+                                                      "BankUnitName":  "All Units",
+                                                      "Id":  9,
+                                                      "UserName":  "dariachy",
+                                                      "FirstName":  "Dany",
+                                                      "LastName":  "RIACHY",
+                                                      "IsSSO":  false,
+                                                      "Email":  "d.riachy@eurobankpb.lu",
+                                                      "PhoneNumber":  "99999999",
+                                                      "Roles":  [
+                                                                    {
+                                                                        "Id":  1,
+                                                                        "Name":  "Admin"
+                                                                    }
+                                                                ],
+                                                      "BankUnitId":  6,
+                                                      "UserGroups":  [
+                                                                         {
+                                                                             "Id":  11,
+                                                                             "Name":  null
+                                                                         },
+                                                                         {
+                                                                             "Id":  23,
+                                                                             "Name":  null
+                                                                         }
+                                                                     ],
+                                                      "UserTargets":  [
+                                                                          {
+                                                                              "Id":  1,
+                                                                              "Name":  null
+                                                                          },
+                                                                          {
+                                                                              "Id":  2,
+                                                                              "Name":  null
+                                                                          },
+                                                                          {
+                                                                              "Id":  3,
+                                                                              "Name":  null
+                                                                          },
+                                                                          {
+                                                                              "Id":  4,
+                                                                              "Name":  null
+                                                                          },
+                                                                          {
+                                                                              "Id":  5,
+                                                                              "Name":  null
+                                                                          },
+                                                                          {
+                                                                              "Id":  7,
+                                                                              "Name":  null
+                                                                          },
+                                                                          {
+                                                                              "Id":  8,
+                                                                              "Name":  null
+                                                                          },
+                                                                          {
+                                                                              "Id":  9,
+                                                                              "Name":  null
+                                                                          },
+                                                                          {
+                                                                              "Id":  10,
+                                                                              "Name":  null
+                                                                          },
+                                                                          {
+                                                                              "Id":  11,
+                                                                              "Name":  null
+                                                                          }
+                                                                      ],
+                                                      "UserDocumentDefinitions":  [
+                                                                                      {
+                                                                                          "Id":  1,
+                                                                                          "Name":  null
+                                                                                      },
+                                                                                      {
+                                                                                          "Id":  2,
+                                                                                          "Name":  null
+                                                                                      },
+                                                                                      {
+                                                                                          "Id":  3,
+                                                                                          "Name":  null
+                                                                                      },
+                                                                                      {
+                                                                                          "Id":  4,
+                                                                                          "Name":  null
+                                                                                      },
+                                                                                      {
+                                                                                          "Id":  5,
+                                                                                          "Name":  null
+                                                                                      },
+                                                                                      {
+                                                                                          "Id":  6,
+                                                                                          "Name":  null
+                                                                                      },
+                                                                                      {
+                                                                                          "Id":  7,
+                                                                                          "Name":  null
+                                                                                      },
+                                                                                      {
+                                                                                          "Id":  8,
+                                                                                          "Name":  null
+                                                                                      },
+                                                                                      {
+                                                                                          "Id":  9,
+                                                                                          "Name":  null
+                                                                                      },
+                                                                                      {
+                                                                                          "Id":  10,
+                                                                                          "Name":  null
+                                                                                      },
+                                                                                      {
+                                                                                          "Id":  11,
+                                                                                          "Name":  null
+                                                                                      },
+                                                                                      {
+                                                                                          "Id":  12,
+                                                                                          "Name":  null
+                                                                                      },
+                                                                                      {
+                                                                                          "Id":  13,
+                                                                                          "Name":  null
+                                                                                      },
+                                                                                      {
+                                                                                          "Id":  14,
+                                                                                          "Name":  null
+                                                                                      }
+                                                                                  ],
+                                                      "IsActive":  true,
+                                                      "PrimaryGroupId":  11,
+                                                      "PrimaryTargetId":  1
+                                                  },
+                                         "Success":  true,
+                                         "Message":  "User has been saved successfully!",
+                                         "ExMessage":  null,
+                                         "ModelErrors":  null
+                                     }
+                    }
+                ],
+    "Total":  null
+}

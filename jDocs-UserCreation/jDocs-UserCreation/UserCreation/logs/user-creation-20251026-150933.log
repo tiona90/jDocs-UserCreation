@@ -1,0 +1,25 @@
+[2025-10-26 15:09:33] [INFO] ==================================================
+[2025-10-26 15:09:33] [INFO] jDocs User Creation Utility Started
+[2025-10-26 15:09:33] [INFO] ==================================================
+[2025-10-26 15:09:33] [INFO] Loading configuration from: .\settings.json
+[2025-10-26 15:09:33] [SUCCESS] Configuration loaded successfully
+[2025-10-26 15:09:33] [INFO] Loading user data from: .\users.json
+[2025-10-26 15:09:33] [SUCCESS] Loaded 2 user(s) from input file
+[2025-10-26 15:09:33] [INFO] Authenticating with jDocs API...
+[2025-10-26 15:09:36] [SUCCESS] Authentication successful
+[2025-10-26 15:09:36] [INFO] ==================================================
+[2025-10-26 15:09:36] [INFO] Starting user creation process
+[2025-10-26 15:09:36] [INFO] ==================================================
+[2025-10-26 15:09:36] [INFO] Creating user: KOKO
+[2025-10-26 15:09:37] [SUCCESS] User created successfully: KOKO
+[2025-10-26 15:09:38] [INFO] Creating user: jane.smith@example.com
+[2025-10-26 15:09:38] [SUCCESS] User created successfully: jane.smith@example.com
+[2025-10-26 15:09:38] [INFO] ==================================================
+[2025-10-26 15:09:38] [INFO] User Creation Summary
+[2025-10-26 15:09:38] [INFO] ==================================================
+[2025-10-26 15:09:38] [INFO] Total Users: 2
+[2025-10-26 15:09:38] [SUCCESS] Successfully Created: 2
+[2025-10-26 15:09:38] [INFO] Failed: 0
+[2025-10-26 15:09:38] [INFO] ==================================================
+[2025-10-26 15:09:38] [INFO] Detailed results saved to: .\logs\user-creation-20251026-150933-results.json
+[2025-10-26 15:09:38] [INFO] Script execution completed

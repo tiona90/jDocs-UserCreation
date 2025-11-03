@@ -1,0 +1,18 @@
+﻿{
+    "Success":  1,
+    "Failed":  0,
+    "Details":  [
+                    {
+                        "UserName":  "gemousio",
+                        "Success":  true,
+                        "Response":  {
+                                         "Data":  null,
+                                         "Success":  false,
+                                         "Message":  "Name gemousio is already taken.",
+                                         "ExMessage":  null,
+                                         "ModelErrors":  null
+                                     }
+                    }
+                ],
+    "Total":  null
+}

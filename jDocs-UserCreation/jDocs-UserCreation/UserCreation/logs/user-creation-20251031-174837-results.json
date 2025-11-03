@@ -1,0 +1,78 @@
+﻿{
+    "Success":  2,
+    "Failed":  0,
+    "Details":  [
+                    {
+                        "UserName":  "M.OBRIEN",
+                        "Success":  true,
+                        "Response":  {
+                                         "Data":  {
+                                                      "BankUnitName":  "Eurobank Private Bank Luxembourg SA - LU0010001",
+                                                      "Id":  7,
+                                                      "UserName":  "M.OBRIEN",
+                                                      "FirstName":  "OBRIEN",
+                                                      "LastName":  "Michael",
+                                                      "IsSSO":  false,
+                                                      "Email":  "m.obrien@eurobankpb.lu",
+                                                      "PhoneNumber":  "982485458",
+                                                      "Roles":  [
+                                                                    {
+                                                                        "Id":  1,
+                                                                        "Name":  "Admin"
+                                                                    }
+                                                                ],
+                                                      "BankUnitId":  1,
+                                                      "UserGroups":  [
+                                                                         {
+                                                                             "Id":  1,
+                                                                             "Name":  null
+                                                                         },
+                                                                         {
+                                                                             "Id":  2,
+                                                                             "Name":  null
+                                                                         }
+                                                                     ],
+                                                      "UserTargets":  [
+                                                                          {
+                                                                              "Id":  1,
+                                                                              "Name":  null
+                                                                          },
+                                                                          {
+                                                                              "Id":  2,
+                                                                              "Name":  null
+                                                                          }
+                                                                      ],
+                                                      "UserDocumentDefinitions":  [
+                                                                                      {
+                                                                                          "Id":  1,
+                                                                                          "Name":  null
+                                                                                      },
+                                                                                      {
+                                                                                          "Id":  3,
+                                                                                          "Name":  null
+                                                                                      }
+                                                                                  ],
+                                                      "IsActive":  true,
+                                                      "PrimaryGroupId":  2,
+                                                      "PrimaryTargetId":  2
+                                                  },
+                                         "Success":  true,
+                                         "Message":  "User has been saved successfully!",
+                                         "ExMessage":  null,
+                                         "ModelErrors":  null
+                                     }
+                    },
+                    {
+                        "UserName":  "B.PATIL",
+                        "Success":  true,
+                        "Response":  {
+                                         "Data":  null,
+                                         "Success":  false,
+                                         "Message":  "Email \u0027B.PATIL@eurobankpb.lu\u0027 is already taken.",
+                                         "ExMessage":  null,
+                                         "ModelErrors":  null
+                                     }
+                    }
+                ],
+    "Total":  2
+}

@@ -1,0 +1,55 @@
+﻿{
+    "Success":  2,
+    "Failed":  0,
+    "Details":  [
+                    {
+                        "UserName":  "aybal",
+                        "Success":  true,
+                        "Response":  {
+                                         "Data":  null,
+                                         "Success":  false,
+                                         "Message":  "Invalid Model",
+                                         "ExMessage":  null,
+                                         "ModelErrors":  {
+                                                             "Roles[0]":  [
+                                                                              "Cannot deserialize the current JSON array (e.g. [1,2,3]) into type \u0027Jenus.Reporting.Models.Business.RoleVM\u0027 because the type requires a JSON object (e.g. {\"name\":\"value\"}) to deserialize correctly.\r\nTo fix this error either change the JSON to a JSON object (e.g. {\"name\":\"value\"}) or change the deserialized type to an array or a type that implements a collection interface (e.g. ICollection, IList) like List\u003cT\u003e that can be deserialized from a JSON array. JsonArrayAttribute can also be added to the type to force it to deserialize from a JSON array.\r\nPath \u0027Roles[0]\u0027, line 12, position 19."
+                                                                          ],
+                                                             "UserTargets[0]":  [
+                                                                                    "Cannot deserialize the current JSON array (e.g. [1,2,3]) into type \u0027Jenus.Reporting.Models.Business.UserTargetVM\u0027 because the type requires a JSON object (e.g. {\"name\":\"value\"}) to deserialize correctly.\r\nTo fix this error either change the JSON to a JSON object (e.g. {\"name\":\"value\"}) or change the deserialized type to an array or a type that implements a collection interface (e.g. ICollection, IList) like List\u003cT\u003e that can be deserialized from a JSON array. JsonArrayAttribute can also be added to the type to force it to deserialize from a JSON array.\r\nPath \u0027UserTargets[0]\u0027, line 20, position 25."
+                                                                                ],
+                                                             "UserDocumentDefinitions[0]":  [
+                                                                                                "Cannot deserialize the current JSON array (e.g. [1,2,3]) into type \u0027Jenus.Reporting.Models.Business.UserDocumentDefinitionVM\u0027 because the type requires a JSON object (e.g. {\"name\":\"value\"}) to deserialize correctly.\r\nTo fix this error either change the JSON to a JSON object (e.g. {\"name\":\"value\"}) or change the deserialized type to an array or a type that implements a collection interface (e.g. ICollection, IList) like List\u003cT\u003e that can be deserialized from a JSON array. JsonArrayAttribute can also be added to the type to force it to deserialize from a JSON array.\r\nPath \u0027UserDocumentDefinitions[0]\u0027, line 28, position 37."
+                                                                                            ],
+                                                             "UserGroups[0]":  [
+                                                                                   "Cannot deserialize the current JSON array (e.g. [1,2,3]) into type \u0027Jenus.Reporting.Models.Business.UserGroupVM\u0027 because the type requires a JSON object (e.g. {\"name\":\"value\"}) to deserialize correctly.\r\nTo fix this error either change the JSON to a JSON object (e.g. {\"name\":\"value\"}) or change the deserialized type to an array or a type that implements a collection interface (e.g. ICollection, IList) like List\u003cT\u003e that can be deserialized from a JSON array. JsonArrayAttribute can also be added to the type to force it to deserialize from a JSON array.\r\nPath \u0027UserGroups[0]\u0027, line 36, position 24."
+                                                                               ]
+                                                         }
+                                     }
+                    },
+                    {
+                        "UserName":  "cywang",
+                        "Success":  true,
+                        "Response":  {
+                                         "Data":  null,
+                                         "Success":  false,
+                                         "Message":  "Invalid Model",
+                                         "ExMessage":  null,
+                                         "ModelErrors":  {
+                                                             "Roles[0]":  [
+                                                                              "Cannot deserialize the current JSON array (e.g. [1,2,3]) into type \u0027Jenus.Reporting.Models.Business.RoleVM\u0027 because the type requires a JSON object (e.g. {\"name\":\"value\"}) to deserialize correctly.\r\nTo fix this error either change the JSON to a JSON object (e.g. {\"name\":\"value\"}) or change the deserialized type to an array or a type that implements a collection interface (e.g. ICollection, IList) like List\u003cT\u003e that can be deserialized from a JSON array. JsonArrayAttribute can also be added to the type to force it to deserialize from a JSON array.\r\nPath \u0027Roles[0]\u0027, line 12, position 19."
+                                                                          ],
+                                                             "UserTargets[0]":  [
+                                                                                    "Cannot deserialize the current JSON array (e.g. [1,2,3]) into type \u0027Jenus.Reporting.Models.Business.UserTargetVM\u0027 because the type requires a JSON object (e.g. {\"name\":\"value\"}) to deserialize correctly.\r\nTo fix this error either change the JSON to a JSON object (e.g. {\"name\":\"value\"}) or change the deserialized type to an array or a type that implements a collection interface (e.g. ICollection, IList) like List\u003cT\u003e that can be deserialized from a JSON array. JsonArrayAttribute can also be added to the type to force it to deserialize from a JSON array.\r\nPath \u0027UserTargets[0]\u0027, line 20, position 25."
+                                                                                ],
+                                                             "UserDocumentDefinitions[0]":  [
+                                                                                                "Cannot deserialize the current JSON array (e.g. [1,2,3]) into type \u0027Jenus.Reporting.Models.Business.UserDocumentDefinitionVM\u0027 because the type requires a JSON object (e.g. {\"name\":\"value\"}) to deserialize correctly.\r\nTo fix this error either change the JSON to a JSON object (e.g. {\"name\":\"value\"}) or change the deserialized type to an array or a type that implements a collection interface (e.g. ICollection, IList) like List\u003cT\u003e that can be deserialized from a JSON array. JsonArrayAttribute can also be added to the type to force it to deserialize from a JSON array.\r\nPath \u0027UserDocumentDefinitions[0]\u0027, line 28, position 37."
+                                                                                            ],
+                                                             "UserGroups[0]":  [
+                                                                                   "Cannot deserialize the current JSON array (e.g. [1,2,3]) into type \u0027Jenus.Reporting.Models.Business.UserGroupVM\u0027 because the type requires a JSON object (e.g. {\"name\":\"value\"}) to deserialize correctly.\r\nTo fix this error either change the JSON to a JSON object (e.g. {\"name\":\"value\"}) or change the deserialized type to an array or a type that implements a collection interface (e.g. ICollection, IList) like List\u003cT\u003e that can be deserialized from a JSON array. JsonArrayAttribute can also be added to the type to force it to deserialize from a JSON array.\r\nPath \u0027UserGroups[0]\u0027, line 36, position 24."
+                                                                               ]
+                                                         }
+                                     }
+                    }
+                ],
+    "Total":  2
+}

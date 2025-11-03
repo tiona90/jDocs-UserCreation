@@ -1,0 +1,4 @@
+--Nee to run
+cd D:\Websites\jDocs-UserCreation\jDocs-UserCreation\UserCreation
+& ".\Convert-CsvToJson.ps1" -CsvPath ".\users-template-filled.csv" -JsonOutPath ".\users.json"
+.\Create-JDocsUsers.ps1

@@ -1,0 +1,66 @@
+﻿{
+    "Success":  2,
+    "Failed":  0,
+    "Details":  [
+                    {
+                        "UserName":  "KOKO",
+                        "Success":  true,
+                        "Response":  {
+                                         "Data":  {
+                                                      "BankUnitName":  "Head Office",
+                                                      "Id":  569,
+                                                      "UserName":  "KOKO",
+                                                      "FirstName":  "KOKOS",
+                                                      "LastName":  "KONLAST",
+                                                      "IsSSO":  false,
+                                                      "Email":  "ionas90@hotmail.com",
+                                                      "PhoneNumber":  "99123456",
+                                                      "Roles":  [
+                                                                    {
+                                                                        "Id":  1,
+                                                                        "Name":  "Admin"
+                                                                    }
+                                                                ],
+                                                      "BankUnitId":  2,
+                                                      "UserGroups":  [
+                                                                         {
+                                                                             "Id":  13,
+                                                                             "Name":  null
+                                                                         }
+                                                                     ],
+                                                      "UserTargets":  [
+                                                                          {
+                                                                              "Id":  35,
+                                                                              "Name":  null
+                                                                          }
+                                                                      ],
+                                                      "UserDocumentDefinitions":  [
+                                                                                      {
+                                                                                          "Id":  5,
+                                                                                          "Name":  null
+                                                                                      }
+                                                                                  ],
+                                                      "IsActive":  true,
+                                                      "PrimaryGroupId":  13,
+                                                      "PrimaryTargetId":  35
+                                                  },
+                                         "Success":  true,
+                                         "Message":  "User has been saved successfully!",
+                                         "ExMessage":  null,
+                                         "ModelErrors":  null
+                                     }
+                    },
+                    {
+                        "UserName":  "jane.smith@example.com",
+                        "Success":  true,
+                        "Response":  {
+                                         "Data":  null,
+                                         "Success":  false,
+                                         "Message":  "Name jane.smith@example.com is already taken.",
+                                         "ExMessage":  null,
+                                         "ModelErrors":  null
+                                     }
+                    }
+                ],
+    "Total":  2
+}

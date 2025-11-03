@@ -1,0 +1,61 @@
+﻿{
+    "Success":  3,
+    "Failed":  0,
+    "Details":  [
+                    {
+                        "UserName":  "ION",
+                        "Success":  true,
+                        "Response":  {
+                                         "Data":  null,
+                                         "Success":  false,
+                                         "Message":  "Invalid Model",
+                                         "ExMessage":  null,
+                                         "ModelErrors":  {
+                                                             "BankUnitId":  [
+                                                                                "Error converting value \"All Units\" to type \u0027System.Nullable`1[System.Int64]\u0027. Path \u0027BankUnitId\u0027, line 8, position 30."
+                                                                            ],
+                                                             "Email":  [
+                                                                           "The Email field is not a valid e-mail address."
+                                                                       ]
+                                                         }
+                                     }
+                    },
+                    {
+                        "UserName":  "Despot",
+                        "Success":  true,
+                        "Response":  {
+                                         "Data":  null,
+                                         "Success":  false,
+                                         "Message":  "Invalid Model",
+                                         "ExMessage":  null,
+                                         "ModelErrors":  {
+                                                             "BankUnitId":  [
+                                                                                "Error converting value \"All Units\" to type \u0027System.Nullable`1[System.Int64]\u0027. Path \u0027BankUnitId\u0027, line 8, position 30."
+                                                                            ],
+                                                             "Email":  [
+                                                                           "The Email field is not a valid e-mail address."
+                                                                       ]
+                                                         }
+                                     }
+                    },
+                    {
+                        "UserName":  "Aant",
+                        "Success":  true,
+                        "Response":  {
+                                         "Data":  null,
+                                         "Success":  false,
+                                         "Message":  "Invalid Model",
+                                         "ExMessage":  null,
+                                         "ModelErrors":  {
+                                                             "BankUnitId":  [
+                                                                                "Error converting value \"All Units\" to type \u0027System.Nullable`1[System.Int64]\u0027. Path \u0027BankUnitId\u0027, line 8, position 30."
+                                                                            ],
+                                                             "Email":  [
+                                                                           "The Email field is not a valid e-mail address."
+                                                                       ]
+                                                         }
+                                     }
+                    }
+                ],
+    "Total":  3
+}

@@ -1,0 +1,22 @@
+﻿{
+    "Success":  1,
+    "Failed":  0,
+    "Details":  [
+                    {
+                        "UserName":  "aniosif",
+                        "Success":  true,
+                        "Response":  {
+                                         "Data":  null,
+                                         "Success":  false,
+                                         "Message":  "Invalid Model",
+                                         "ExMessage":  null,
+                                         "ModelErrors":  {
+                                                             "Email":  [
+                                                                           "The Email field is not a valid e-mail address."
+                                                                       ]
+                                                         }
+                                     }
+                    }
+                ],
+    "Total":  null
+}

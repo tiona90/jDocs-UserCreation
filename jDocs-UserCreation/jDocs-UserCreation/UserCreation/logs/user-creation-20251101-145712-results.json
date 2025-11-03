@@ -1,0 +1,18 @@
+﻿{
+    "Success":  1,
+    "Failed":  0,
+    "Details":  [
+                    {
+                        "UserName":  "dariachy",
+                        "Success":  true,
+                        "Response":  {
+                                         "Data":  null,
+                                         "Success":  false,
+                                         "Message":  "Something went wrong, please try again after sometime.",
+                                         "ExMessage":  "An error occurred while updating the entries. See the inner exception for details.",
+                                         "ModelErrors":  null
+                                     }
+                    }
+                ],
+    "Total":  null
+}

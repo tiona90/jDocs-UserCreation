@@ -1,0 +1,29 @@
+﻿{
+    "Success":  2,
+    "Failed":  0,
+    "Details":  [
+                    {
+                        "UserName":  "ww",
+                        "Success":  true,
+                        "Response":  {
+                                         "Data":  null,
+                                         "Success":  false,
+                                         "Message":  "Name ww is already taken.",
+                                         "ExMessage":  null,
+                                         "ModelErrors":  null
+                                     }
+                    },
+                    {
+                        "UserName":  "yyyyy.smith@example.com",
+                        "Success":  true,
+                        "Response":  {
+                                         "Data":  null,
+                                         "Success":  false,
+                                         "Message":  "Name yyyyy.smith@example.com is already taken.",
+                                         "ExMessage":  null,
+                                         "ModelErrors":  null
+                                     }
+                    }
+                ],
+    "Total":  2
+}

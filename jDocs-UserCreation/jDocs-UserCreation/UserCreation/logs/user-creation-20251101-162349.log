@@ -1,0 +1,43 @@
+[2025-11-01 16:23:49] [INFO] ==================================================
+[2025-11-01 16:23:49] [INFO] jDocs User Creation Utility Started
+[2025-11-01 16:23:49] [INFO] ==================================================
+[2025-11-01 16:23:49] [INFO] Loading configuration from: .\settings.json
+[2025-11-01 16:23:49] [SUCCESS] Configuration loaded successfully
+[2025-11-01 16:23:49] [INFO] Loading user data from: .\users.json
+[2025-11-01 16:23:49] [SUCCESS] Loaded 11 user(s) from input file
+[2025-11-01 16:23:49] [INFO] Authenticating with jDocs API...
+[2025-11-01 16:23:49] [SUCCESS] Authentication successful
+[2025-11-01 16:23:49] [INFO] ==================================================
+[2025-11-01 16:23:49] [INFO] Starting user creation process
+[2025-11-01 16:23:49] [INFO] ==================================================
+[2025-11-01 16:23:49] [INFO] Creating user: gemousio
+[2025-11-01 16:23:49] [SUCCESS] User created successfully: gemousio
+[2025-11-01 16:23:50] [INFO] Creating user: harizopo
+[2025-11-01 16:23:50] [SUCCESS] User created successfully: harizopo
+[2025-11-01 16:23:50] [INFO] Creating user: isskalid
+[2025-11-01 16:23:50] [SUCCESS] User created successfully: isskalid
+[2025-11-01 16:23:51] [INFO] Creating user: atbratso
+[2025-11-01 16:23:51] [SUCCESS] User created successfully: atbratso
+[2025-11-01 16:23:51] [INFO] Creating user: aniosif
+[2025-11-01 16:23:51] [SUCCESS] User created successfully: aniosif
+[2025-11-01 16:23:52] [INFO] Creating user: kastamat
+[2025-11-01 16:23:52] [SUCCESS] User created successfully: kastamat
+[2025-11-01 16:23:52] [INFO] Creating user: lipittao
+[2025-11-01 16:23:52] [SUCCESS] User created successfully: lipittao
+[2025-11-01 16:23:53] [INFO] Creating user: nistrobo
+[2025-11-01 16:23:53] [SUCCESS] User created successfully: nistrobo
+[2025-11-01 16:23:53] [INFO] Creating user: yamelnik
+[2025-11-01 16:23:53] [SUCCESS] User created successfully: yamelnik
+[2025-11-01 16:23:54] [INFO] Creating user: zigounar
+[2025-11-01 16:23:54] [SUCCESS] User created successfully: zigounar
+[2025-11-01 16:23:54] [INFO] Creating user: nichantz
+[2025-11-01 16:23:54] [SUCCESS] User created successfully: nichantz
+[2025-11-01 16:23:55] [INFO] ==================================================
+[2025-11-01 16:23:55] [INFO] User Creation Summary
+[2025-11-01 16:23:55] [INFO] ==================================================
+[2025-11-01 16:23:55] [INFO] Total Users: 11
+[2025-11-01 16:23:55] [SUCCESS] Successfully Created: 11
+[2025-11-01 16:23:55] [INFO] Failed: 0
+[2025-11-01 16:23:55] [INFO] ==================================================
+[2025-11-01 16:23:55] [INFO] Detailed results saved to: .\logs\user-creation-20251101-162349-results.json
+[2025-11-01 16:23:55] [INFO] Script execution completed

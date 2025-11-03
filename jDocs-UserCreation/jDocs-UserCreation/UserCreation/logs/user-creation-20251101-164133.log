@@ -1,0 +1,321 @@
+[2025-11-01 16:41:33] [INFO] ==================================================
+[2025-11-01 16:41:33] [INFO] jDocs User Creation Utility Started
+[2025-11-01 16:41:33] [INFO] ==================================================
+[2025-11-01 16:41:33] [INFO] Loading configuration from: .\settings.json
+[2025-11-01 16:41:33] [SUCCESS] Configuration loaded successfully
+[2025-11-01 16:41:33] [INFO] Loading user data from: .\users.json
+[2025-11-01 16:41:33] [SUCCESS] Loaded 150 user(s) from input file
+[2025-11-01 16:41:33] [INFO] Authenticating with jDocs API...
+[2025-11-01 16:41:33] [SUCCESS] Authentication successful
+[2025-11-01 16:41:33] [INFO] ==================================================
+[2025-11-01 16:41:33] [INFO] Starting user creation process
+[2025-11-01 16:41:33] [INFO] ==================================================
+[2025-11-01 16:41:33] [INFO] Creating user: aybal
+[2025-11-01 16:41:33] [SUCCESS] User created successfully: aybal
+[2025-11-01 16:41:34] [INFO] Creating user: cywang
+[2025-11-01 16:41:34] [SUCCESS] User created successfully: cywang
+[2025-11-01 16:41:34] [INFO] Creating user: gechanio
+[2025-11-01 16:41:34] [SUCCESS] User created successfully: gechanio
+[2025-11-01 16:41:35] [INFO] Creating user: iofragki
+[2025-11-01 16:41:35] [SUCCESS] User created successfully: iofragki
+[2025-11-01 16:41:35] [INFO] Creating user: iontzouv
+[2025-11-01 16:41:35] [SUCCESS] User created successfully: iontzouv
+[2025-11-01 16:41:36] [INFO] Creating user: jeercoli
+[2025-11-01 16:41:36] [SUCCESS] User created successfully: jeercoli
+[2025-11-01 16:41:36] [INFO] Creating user: kopappas
+[2025-11-01 16:41:36] [SUCCESS] User created successfully: kopappas
+[2025-11-01 16:41:37] [INFO] Creating user: qusaudmo
+[2025-11-01 16:41:37] [SUCCESS] User created successfully: qusaudmo
+[2025-11-01 16:41:37] [INFO] Creating user: stalomen
+[2025-11-01 16:41:37] [SUCCESS] User created successfully: stalomen
+[2025-11-01 16:41:38] [INFO] Creating user: sosaltid
+[2025-11-01 16:41:38] [SUCCESS] User created successfully: sosaltid
+[2025-11-01 16:41:38] [INFO] Creating user: matsalik
+[2025-11-01 16:41:38] [SUCCESS] User created successfully: matsalik
+[2025-11-01 16:41:39] [INFO] Creating user: gemousio
+[2025-11-01 16:41:39] [SUCCESS] User created successfully: gemousio
+[2025-11-01 16:41:39] [INFO] Creating user: harizopo
+[2025-11-01 16:41:39] [SUCCESS] User created successfully: harizopo
+[2025-11-01 16:41:40] [INFO] Creating user: isskalid
+[2025-11-01 16:41:40] [SUCCESS] User created successfully: isskalid
+[2025-11-01 16:41:40] [INFO] Creating user: kobabali
+[2025-11-01 16:41:40] [SUCCESS] User created successfully: kobabali
+[2025-11-01 16:41:41] [INFO] Creating user: atbratso
+[2025-11-01 16:41:41] [SUCCESS] User created successfully: atbratso
+[2025-11-01 16:41:41] [INFO] Creating user: aniosif
+[2025-11-01 16:41:41] [SUCCESS] User created successfully: aniosif
+[2025-11-01 16:41:42] [INFO] Creating user: kastamat
+[2025-11-01 16:41:42] [SUCCESS] User created successfully: kastamat
+[2025-11-01 16:41:42] [INFO] Creating user: lipittao
+[2025-11-01 16:41:42] [SUCCESS] User created successfully: lipittao
+[2025-11-01 16:41:43] [INFO] Creating user: nistrobo
+[2025-11-01 16:41:43] [SUCCESS] User created successfully: nistrobo
+[2025-11-01 16:41:43] [INFO] Creating user: yamelnik
+[2025-11-01 16:41:43] [SUCCESS] User created successfully: yamelnik
+[2025-11-01 16:41:44] [INFO] Creating user: zigounar
+[2025-11-01 16:41:44] [SUCCESS] User created successfully: zigounar
+[2025-11-01 16:41:44] [INFO] Creating user: nichantz
+[2025-11-01 16:41:44] [SUCCESS] User created successfully: nichantz
+[2025-11-01 16:41:45] [INFO] Creating user: ahtakkou
+[2025-11-01 16:41:45] [SUCCESS] User created successfully: ahtakkou
+[2025-11-01 16:41:46] [INFO] Creating user: lomitrop
+[2025-11-01 16:41:46] [SUCCESS] User created successfully: lomitrop
+[2025-11-01 16:41:46] [INFO] Creating user: napire
+[2025-11-01 16:41:46] [SUCCESS] User created successfully: napire
+[2025-11-01 16:41:47] [INFO] Creating user: dispyrou
+[2025-11-01 16:41:47] [SUCCESS] User created successfully: dispyrou
+[2025-11-01 16:41:47] [INFO] Creating user: gecallig
+[2025-11-01 16:41:47] [SUCCESS] User created successfully: gecallig
+[2025-11-01 16:41:48] [INFO] Creating user: slpavlov
+[2025-11-01 16:41:48] [SUCCESS] User created successfully: slpavlov
+[2025-11-01 16:41:48] [INFO] Creating user: thmylona
+[2025-11-01 16:41:48] [SUCCESS] User created successfully: thmylona
+[2025-11-01 16:41:49] [INFO] Creating user: clbastia
+[2025-11-01 16:41:49] [SUCCESS] User created successfully: clbastia
+[2025-11-01 16:41:49] [INFO] Creating user: iokappas
+[2025-11-01 16:41:49] [SUCCESS] User created successfully: iokappas
+[2025-11-01 16:41:50] [INFO] Creating user: jupegora
+[2025-11-01 16:41:50] [SUCCESS] User created successfully: jupegora
+[2025-11-01 16:41:50] [INFO] Creating user: lostocco
+[2025-11-01 16:41:50] [SUCCESS] User created successfully: lostocco
+[2025-11-01 16:41:51] [INFO] Creating user: kaadilza
+[2025-11-01 16:41:51] [SUCCESS] User created successfully: kaadilza
+[2025-11-01 16:41:51] [INFO] Creating user: simalino
+[2025-11-01 16:41:51] [SUCCESS] User created successfully: simalino
+[2025-11-01 16:41:52] [INFO] Creating user: anfotaki
+[2025-11-01 16:41:52] [SUCCESS] User created successfully: anfotaki
+[2025-11-01 16:41:52] [INFO] Creating user: chwadke
+[2025-11-01 16:41:52] [SUCCESS] User created successfully: chwadke
+[2025-11-01 16:41:53] [INFO] Creating user: elcharve
+[2025-11-01 16:41:53] [SUCCESS] User created successfully: elcharve
+[2025-11-01 16:41:53] [INFO] Creating user: ilsoudan
+[2025-11-01 16:41:53] [SUCCESS] User created successfully: ilsoudan
+[2025-11-01 16:41:54] [INFO] Creating user: mofofana
+[2025-11-01 16:41:54] [SUCCESS] User created successfully: mofofana
+[2025-11-01 16:41:54] [INFO] Creating user: michinda
+[2025-11-01 16:41:54] [SUCCESS] User created successfully: michinda
+[2025-11-01 16:41:55] [INFO] Creating user: mapapach
+[2025-11-01 16:41:55] [SUCCESS] User created successfully: mapapach
+[2025-11-01 16:41:55] [INFO] Creating user: chgeorgi
+[2025-11-01 16:41:55] [SUCCESS] User created successfully: chgeorgi
+[2025-11-01 16:41:56] [INFO] Creating user: anantono
+[2025-11-01 16:41:56] [SUCCESS] User created successfully: anantono
+[2025-11-01 16:41:56] [INFO] Creating user: aniasoni
+[2025-11-01 16:41:56] [SUCCESS] User created successfully: aniasoni
+[2025-11-01 16:41:57] [INFO] Creating user: anproest
+[2025-11-01 16:41:57] [SUCCESS] User created successfully: anproest
+[2025-11-01 16:41:57] [INFO] Creating user: dacsorba
+[2025-11-01 16:41:57] [SUCCESS] User created successfully: dacsorba
+[2025-11-01 16:41:58] [INFO] Creating user: evmamour
+[2025-11-01 16:41:58] [SUCCESS] User created successfully: evmamour
+[2025-11-01 16:41:58] [INFO] Creating user: irkhatri
+[2025-11-01 16:41:58] [SUCCESS] User created successfully: irkhatri
+[2025-11-01 16:41:59] [INFO] Creating user: iotroula
+[2025-11-01 16:41:59] [SUCCESS] User created successfully: iotroula
+[2025-11-01 16:41:59] [INFO] Creating user: kachioni
+[2025-11-01 16:41:59] [SUCCESS] User created successfully: kachioni
+[2025-11-01 16:42:00] [INFO] Creating user: kapolyzo
+[2025-11-01 16:42:00] [SUCCESS] User created successfully: kapolyzo
+[2025-11-01 16:42:00] [INFO] Creating user: micontre
+[2025-11-01 16:42:00] [SUCCESS] User created successfully: micontre
+[2025-11-01 16:42:01] [INFO] Creating user: maemilss
+[2025-11-01 16:42:01] [SUCCESS] User created successfully: maemilss
+[2025-11-01 16:42:02] [INFO] Creating user: maoikono
+[2025-11-01 16:42:02] [SUCCESS] User created successfully: maoikono
+[2025-11-01 16:42:02] [INFO] Creating user: nachampa
+[2025-11-01 16:42:02] [SUCCESS] User created successfully: nachampa
+[2025-11-01 16:42:03] [INFO] Creating user: thwillis
+[2025-11-01 16:42:03] [SUCCESS] User created successfully: thwillis
+[2025-11-01 16:42:03] [INFO] Creating user: vagiapis
+[2025-11-01 16:42:03] [SUCCESS] User created successfully: vagiapis
+[2025-11-01 16:42:04] [INFO] Creating user: vapapado
+[2025-11-01 16:42:04] [SUCCESS] User created successfully: vapapado
+[2025-11-01 16:42:04] [INFO] Creating user: asgianno
+[2025-11-01 16:42:04] [SUCCESS] User created successfully: asgianno
+[2025-11-01 16:42:05] [INFO] Creating user: livassil
+[2025-11-01 16:42:05] [SUCCESS] User created successfully: livassil
+[2025-11-01 16:42:05] [INFO] Creating user: chberton
+[2025-11-01 16:42:05] [SUCCESS] User created successfully: chberton
+[2025-11-01 16:42:06] [INFO] Creating user: damarc
+[2025-11-01 16:42:06] [SUCCESS] User created successfully: damarc
+[2025-11-01 16:42:06] [INFO] Creating user: erdemirc
+[2025-11-01 16:42:06] [SUCCESS] User created successfully: erdemirc
+[2025-11-01 16:42:07] [INFO] Creating user: evonofre
+[2025-11-01 16:42:07] [SUCCESS] User created successfully: evonofre
+[2025-11-01 16:42:07] [INFO] Creating user: habenlah
+[2025-11-01 16:42:07] [SUCCESS] User created successfully: habenlah
+[2025-11-01 16:42:08] [INFO] Creating user: jobento
+[2025-11-01 16:42:08] [SUCCESS] User created successfully: jobento
+[2025-11-01 16:42:08] [INFO] Creating user: masoulei
+[2025-11-01 16:42:08] [SUCCESS] User created successfully: masoulei
+[2025-11-01 16:42:09] [INFO] Creating user: nunascim
+[2025-11-01 16:42:09] [SUCCESS] User created successfully: nunascim
+[2025-11-01 16:42:09] [INFO] Creating user: syivanov
+[2025-11-01 16:42:09] [SUCCESS] User created successfully: syivanov
+[2025-11-01 16:42:10] [INFO] Creating user: vomoysia
+[2025-11-01 16:42:10] [SUCCESS] User created successfully: vomoysia
+[2025-11-01 16:42:10] [INFO] Creating user: hefotine
+[2025-11-01 16:42:10] [SUCCESS] User created successfully: hefotine
+[2025-11-01 16:42:11] [INFO] Creating user: evdetsik
+[2025-11-01 16:42:11] [SUCCESS] User created successfully: evdetsik
+[2025-11-01 16:42:11] [INFO] Creating user: ilmichai
+[2025-11-01 16:42:11] [SUCCESS] User created successfully: ilmichai
+[2025-11-01 16:42:12] [INFO] Creating user: sehakan
+[2025-11-01 16:42:12] [SUCCESS] User created successfully: sehakan
+[2025-11-01 16:42:12] [INFO] Creating user: tapulwer
+[2025-11-01 16:42:12] [SUCCESS] User created successfully: tapulwer
+[2025-11-01 16:42:13] [INFO] Creating user: amaidi
+[2025-11-01 16:42:13] [SUCCESS] User created successfully: amaidi
+[2025-11-01 16:42:13] [INFO] Creating user: aiilyuba
+[2025-11-01 16:42:13] [SUCCESS] User created successfully: aiilyuba
+[2025-11-01 16:42:14] [INFO] Creating user: alpilipe
+[2025-11-01 16:42:14] [SUCCESS] User created successfully: alpilipe
+[2025-11-01 16:42:14] [INFO] Creating user: dedamjan
+[2025-11-01 16:42:14] [SUCCESS] User created successfully: dedamjan
+[2025-11-01 16:42:15] [INFO] Creating user: klsomeir
+[2025-11-01 16:42:15] [SUCCESS] User created successfully: klsomeir
+[2025-11-01 16:42:16] [INFO] Creating user: mamugunt
+[2025-11-01 16:42:16] [SUCCESS] User created successfully: mamugunt
+[2025-11-01 16:42:16] [INFO] Creating user: nehadji
+[2025-11-01 16:42:16] [SUCCESS] User created successfully: nehadji
+[2025-11-01 16:42:17] [INFO] Creating user: antyurin
+[2025-11-01 16:42:17] [SUCCESS] User created successfully: antyurin
+[2025-11-01 16:42:17] [INFO] Creating user: bimamoun
+[2025-11-01 16:42:17] [SUCCESS] User created successfully: bimamoun
+[2025-11-01 16:42:18] [INFO] Creating user: chboumai
+[2025-11-01 16:42:18] [SUCCESS] User created successfully: chboumai
+[2025-11-01 16:42:18] [INFO] Creating user: mobazzao
+[2025-11-01 16:42:18] [SUCCESS] User created successfully: mobazzao
+[2025-11-01 16:42:19] [INFO] Creating user: sapatil
+[2025-11-01 16:42:19] [SUCCESS] User created successfully: sapatil
+[2025-11-01 16:42:19] [INFO] Creating user: mimakrod
+[2025-11-01 16:42:19] [SUCCESS] User created successfully: mimakrod
+[2025-11-01 16:42:20] [INFO] Creating user: dikameni
+[2025-11-01 16:42:20] [SUCCESS] User created successfully: dikameni
+[2025-11-01 16:42:20] [INFO] Creating user: ditatali
+[2025-11-01 16:42:20] [SUCCESS] User created successfully: ditatali
+[2025-11-01 16:42:21] [INFO] Creating user: folagano
+[2025-11-01 16:42:21] [SUCCESS] User created successfully: folagano
+[2025-11-01 16:42:21] [INFO] Creating user: verashko
+[2025-11-01 16:42:21] [SUCCESS] User created successfully: verashko
+[2025-11-01 16:42:22] [INFO] Creating user: atdaskag
+[2025-11-01 16:42:22] [SUCCESS] User created successfully: atdaskag
+[2025-11-01 16:42:22] [INFO] Creating user: evkarako
+[2025-11-01 16:42:22] [SUCCESS] User created successfully: evkarako
+[2025-11-01 16:42:23] [INFO] Creating user: kostafil
+[2025-11-01 16:42:23] [SUCCESS] User created successfully: kostafil
+[2025-11-01 16:42:23] [INFO] Creating user: kotasiop
+[2025-11-01 16:42:23] [SUCCESS] User created successfully: kotasiop
+[2025-11-01 16:42:24] [INFO] Creating user: spvlacha
+[2025-11-01 16:42:24] [SUCCESS] User created successfully: spvlacha
+[2025-11-01 16:42:24] [INFO] Creating user: anmantou
+[2025-11-01 16:42:24] [SUCCESS] User created successfully: anmantou
+[2025-11-01 16:42:25] [INFO] Creating user: sochryso
+[2025-11-01 16:42:25] [SUCCESS] User created successfully: sochryso
+[2025-11-01 16:42:25] [INFO] Creating user: chphylac
+[2025-11-01 16:42:25] [SUCCESS] User created successfully: chphylac
+[2025-11-01 16:42:26] [INFO] Creating user: evogefer
+[2025-11-01 16:42:26] [SUCCESS] User created successfully: evogefer
+[2025-11-01 16:42:26] [INFO] Creating user: notsakna
+[2025-11-01 16:42:26] [SUCCESS] User created successfully: notsakna
+[2025-11-01 16:42:27] [INFO] Creating user: stzeriti
+[2025-11-01 16:42:27] [SUCCESS] User created successfully: stzeriti
+[2025-11-01 16:42:27] [INFO] Creating user: descotla
+[2025-11-01 16:42:27] [SUCCESS] User created successfully: descotla
+[2025-11-01 16:42:28] [INFO] Creating user: altsouri
+[2025-11-01 16:42:28] [SUCCESS] User created successfully: altsouri
+[2025-11-01 16:42:28] [INFO] Creating user: anstamat
+[2025-11-01 16:42:28] [SUCCESS] User created successfully: anstamat
+[2025-11-01 16:42:29] [INFO] Creating user: chfriche
+[2025-11-01 16:42:29] [SUCCESS] User created successfully: chfriche
+[2025-11-01 16:42:30] [INFO] Creating user: thsimeon
+[2025-11-01 16:42:30] [SUCCESS] User created successfully: thsimeon
+[2025-11-01 16:42:30] [INFO] Creating user: evgkinni
+[2025-11-01 16:42:30] [SUCCESS] User created successfully: evgkinni
+[2025-11-01 16:42:31] [INFO] Creating user: ankotsop
+[2025-11-01 16:42:31] [SUCCESS] User created successfully: ankotsop
+[2025-11-01 16:42:31] [INFO] Creating user: alpantol
+[2025-11-01 16:42:31] [SUCCESS] User created successfully: alpantol
+[2025-11-01 16:42:32] [INFO] Creating user: antsatso
+[2025-11-01 16:42:32] [SUCCESS] User created successfully: antsatso
+[2025-11-01 16:42:32] [INFO] Creating user: divouvou
+[2025-11-01 16:42:32] [SUCCESS] User created successfully: divouvou
+[2025-11-01 16:42:33] [INFO] Creating user: mabosmou
+[2025-11-01 16:42:33] [SUCCESS] User created successfully: mabosmou
+[2025-11-01 16:42:33] [INFO] Creating user: stkarath
+[2025-11-01 16:42:33] [SUCCESS] User created successfully: stkarath
+[2025-11-01 16:42:34] [INFO] Creating user: shmollin
+[2025-11-01 16:42:34] [SUCCESS] User created successfully: shmollin
+[2025-11-01 16:42:34] [INFO] Creating user: stvanden
+[2025-11-01 16:42:34] [SUCCESS] User created successfully: stvanden
+[2025-11-01 16:42:35] [INFO] Creating user: geercan
+[2025-11-01 16:42:35] [SUCCESS] User created successfully: geercan
+[2025-11-01 16:42:35] [INFO] Creating user: anabazis
+[2025-11-01 16:42:35] [SUCCESS] User created successfully: anabazis
+[2025-11-01 16:42:36] [INFO] Creating user: angronin
+[2025-11-01 16:42:36] [SUCCESS] User created successfully: angronin
+[2025-11-01 16:42:36] [INFO] Creating user: evgenche
+[2025-11-01 16:42:36] [SUCCESS] User created successfully: evgenche
+[2025-11-01 16:42:37] [INFO] Creating user: gepapage
+[2025-11-01 16:42:37] [SUCCESS] User created successfully: gepapage
+[2025-11-01 16:42:37] [INFO] Creating user: iroikono
+[2025-11-01 16:42:37] [SUCCESS] User created successfully: iroikono
+[2025-11-01 16:42:38] [INFO] Creating user: kakavafa
+[2025-11-01 16:42:38] [SUCCESS] User created successfully: kakavafa
+[2025-11-01 16:42:38] [INFO] Creating user: pabourog
+[2025-11-01 16:42:38] [SUCCESS] User created successfully: pabourog
+[2025-11-01 16:42:39] [INFO] Creating user: anntomar
+[2025-11-01 16:42:39] [SUCCESS] User created successfully: anntomar
+[2025-11-01 16:42:39] [INFO] Creating user: ercyc
+[2025-11-01 16:42:39] [SUCCESS] User created successfully: ercyc
+[2025-11-01 16:42:40] [INFO] Creating user: gehatzin
+[2025-11-01 16:42:40] [SUCCESS] User created successfully: gehatzin
+[2025-11-01 16:42:40] [INFO] Creating user: grrousso
+[2025-11-01 16:42:40] [SUCCESS] User created successfully: grrousso
+[2025-11-01 16:42:41] [INFO] Creating user: kokallia
+[2025-11-01 16:42:41] [SUCCESS] User created successfully: kokallia
+[2025-11-01 16:42:41] [INFO] Creating user: lovillam
+[2025-11-01 16:42:41] [SUCCESS] User created successfully: lovillam
+[2025-11-01 16:42:42] [INFO] Creating user: mamakryd
+[2025-11-01 16:42:42] [SUCCESS] User created successfully: mamakryd
+[2025-11-01 16:42:43] [INFO] Creating user: niaikate
+[2025-11-01 16:42:43] [SUCCESS] User created successfully: niaikate
+[2025-11-01 16:42:43] [INFO] Creating user: sarasulo
+[2025-11-01 16:42:43] [SUCCESS] User created successfully: sarasulo
+[2025-11-01 16:42:44] [INFO] Creating user: dikaklam
+[2025-11-01 16:42:44] [SUCCESS] User created successfully: dikaklam
+[2025-11-01 16:42:44] [INFO] Creating user: erkonsta
+[2025-11-01 16:42:44] [SUCCESS] User created successfully: erkonsta
+[2025-11-01 16:42:45] [INFO] Creating user: efiatrop
+[2025-11-01 16:42:45] [SUCCESS] User created successfully: efiatrop
+[2025-11-01 16:42:45] [INFO] Creating user: iltsakal
+[2025-11-01 16:42:45] [SUCCESS] User created successfully: iltsakal
+[2025-11-01 16:42:46] [INFO] Creating user: thtavoul
+[2025-11-01 16:42:46] [SUCCESS] User created successfully: thtavoul
+[2025-11-01 16:42:46] [INFO] Creating user: habouden
+[2025-11-01 16:42:46] [SUCCESS] User created successfully: habouden
+[2025-11-01 16:42:47] [INFO] Creating user: jopadiou
+[2025-11-01 16:42:47] [SUCCESS] User created successfully: jopadiou
+[2025-11-01 16:42:47] [INFO] Creating user: koxanthi
+[2025-11-01 16:42:47] [SUCCESS] User created successfully: koxanthi
+[2025-11-01 16:42:48] [INFO] Creating user: nokruger
+[2025-11-01 16:42:48] [SUCCESS] User created successfully: nokruger
+[2025-11-01 16:42:48] [INFO] Creating user: qumaffei
+[2025-11-01 16:42:48] [SUCCESS] User created successfully: qumaffei
+[2025-11-01 16:42:49] [INFO] Creating user: samatias
+[2025-11-01 16:42:49] [SUCCESS] User created successfully: samatias
+[2025-11-01 16:42:49] [INFO] Creating user: tachucko
+[2025-11-01 16:42:49] [SUCCESS] User created successfully: tachucko
+[2025-11-01 16:42:50] [INFO] Creating user: vipalaor
+[2025-11-01 16:42:50] [SUCCESS] User created successfully: vipalaor
+[2025-11-01 16:42:50] [INFO] Creating user: kapourna
+[2025-11-01 16:42:50] [SUCCESS] User created successfully: kapourna
+[2025-11-01 16:42:51] [INFO] ==================================================
+[2025-11-01 16:42:51] [INFO] User Creation Summary
+[2025-11-01 16:42:51] [INFO] ==================================================
+[2025-11-01 16:42:51] [INFO] Total Users: 150
+[2025-11-01 16:42:51] [SUCCESS] Successfully Created: 150
+[2025-11-01 16:42:51] [INFO] Failed: 0
+[2025-11-01 16:42:51] [INFO] ==================================================
+[2025-11-01 16:42:51] [INFO] Detailed results saved to: .\logs\user-creation-20251101-164133-results.json
+[2025-11-01 16:42:51] [INFO] Script execution completed

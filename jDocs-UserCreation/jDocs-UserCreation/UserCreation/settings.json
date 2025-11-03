@@ -1,0 +1,11 @@
+{
+  "apiBaseUrl": "https://idocs-lu.isystems.local/services/api/Org",
+  "loginEndpoint": "/Account/Login",
+  "createUserEndpoint": "/Users",
+  "callbackUrl": "idocs-lu.isystems.local",
+  "credentials": {
+    "username": "admin@jdocs.com",
+    "password": "JDocs123#",
+    "grant_type": "password"
+  }
+}

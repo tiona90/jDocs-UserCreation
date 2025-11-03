@@ -1,0 +1,127 @@
+﻿{
+    "Success":  2,
+    "Failed":  0,
+    "Details":  [
+                    {
+                        "UserName":  "rthdrfg",
+                        "Success":  true,
+                        "Response":  {
+                                         "Data":  {
+                                                      "BankUnitName":  "Head Office",
+                                                      "Id":  583,
+                                                      "UserName":  "rthdrfg",
+                                                      "FirstName":  "Test20",
+                                                      "LastName":  "sfsdf",
+                                                      "IsSSO":  false,
+                                                      "Email":  "test20@hotmail.com",
+                                                      "PhoneNumber":  "99999999",
+                                                      "Roles":  [
+                                                                    {
+                                                                        "Id":  1,
+                                                                        "Name":  "Admin"
+                                                                    }
+                                                                ],
+                                                      "BankUnitId":  2,
+                                                      "UserGroups":  [
+                                                                         {
+                                                                             "Id":  12,
+                                                                             "Name":  null
+                                                                         },
+                                                                         {
+                                                                             "Id":  16,
+                                                                             "Name":  null
+                                                                         }
+                                                                     ],
+                                                      "UserTargets":  [
+                                                                          {
+                                                                              "Id":  15,
+                                                                              "Name":  null
+                                                                          },
+                                                                          {
+                                                                              "Id":  34,
+                                                                              "Name":  null
+                                                                          }
+                                                                      ],
+                                                      "UserDocumentDefinitions":  [
+                                                                                      {
+                                                                                          "Id":  2,
+                                                                                          "Name":  null
+                                                                                      },
+                                                                                      {
+                                                                                          "Id":  5,
+                                                                                          "Name":  null
+                                                                                      }
+                                                                                  ],
+                                                      "IsActive":  true,
+                                                      "PrimaryGroupId":  13,
+                                                      "PrimaryTargetId":  15
+                                                  },
+                                         "Success":  true,
+                                         "Message":  "User has been saved successfully!",
+                                         "ExMessage":  null,
+                                         "ModelErrors":  null
+                                     }
+                    },
+                    {
+                        "UserName":  "ryy",
+                        "Success":  true,
+                        "Response":  {
+                                         "Data":  {
+                                                      "BankUnitName":  "Head Office",
+                                                      "Id":  584,
+                                                      "UserName":  "ryy",
+                                                      "FirstName":  "Test121",
+                                                      "LastName":  "fght",
+                                                      "IsSSO":  false,
+                                                      "Email":  "test121@hotmail.com",
+                                                      "PhoneNumber":  "99999999",
+                                                      "Roles":  [
+                                                                    {
+                                                                        "Id":  1,
+                                                                        "Name":  "Admin"
+                                                                    }
+                                                                ],
+                                                      "BankUnitId":  2,
+                                                      "UserGroups":  [
+                                                                         {
+                                                                             "Id":  13,
+                                                                             "Name":  null
+                                                                         },
+                                                                         {
+                                                                             "Id":  14,
+                                                                             "Name":  null
+                                                                         }
+                                                                     ],
+                                                      "UserTargets":  [
+                                                                          {
+                                                                              "Id":  15,
+                                                                              "Name":  null
+                                                                          },
+                                                                          {
+                                                                              "Id":  36,
+                                                                              "Name":  null
+                                                                          }
+                                                                      ],
+                                                      "UserDocumentDefinitions":  [
+                                                                                      {
+                                                                                          "Id":  10,
+                                                                                          "Name":  null
+                                                                                      },
+                                                                                      {
+                                                                                          "Id":  11,
+                                                                                          "Name":  null
+                                                                                      }
+                                                                                  ],
+                                                      "IsActive":  true,
+                                                      "PrimaryGroupId":  13,
+                                                      "PrimaryTargetId":  15
+                                                  },
+                                         "Success":  true,
+                                         "Message":  "User has been saved successfully!",
+                                         "ExMessage":  null,
+                                         "ModelErrors":  null
+                                     }
+                    }
+                ],
+    "Total":  2
+}

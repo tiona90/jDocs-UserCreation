@@ -1,0 +1,29 @@
+﻿{
+    "Success":  2,
+    "Failed":  0,
+    "Details":  [
+                    {
+                        "UserName":  "aybal",
+                        "Success":  true,
+                        "Response":  {
+                                         "Data":  null,
+                                         "Success":  false,
+                                         "Message":  "Something went wrong, please try again after sometime.",
+                                         "ExMessage":  "An error occurred while updating the entries. See the inner exception for details.",
+                                         "ModelErrors":  null
+                                     }
+                    },
+                    {
+                        "UserName":  "cywang",
+                        "Success":  true,
+                        "Response":  {
+                                         "Data":  null,
+                                         "Success":  false,
+                                         "Message":  "Something went wrong, please try again after sometime.",
+                                         "ExMessage":  "An error occurred while updating the entries. See the inner exception for details.",
+                                         "ModelErrors":  null
+                                     }
+                    }
+                ],
+    "Total":  2
+}
